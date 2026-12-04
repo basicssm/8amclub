@@ -2,7 +2,7 @@ export type Lang = "en" | "es";
 export const LANGS: Lang[] = ["en", "es"];
 
 const en = {
-  nav: { manifesto: "Manifesto", values: "Values", shop: "Shop", bag: "Bag", lang: "Language" },
+  nav: { manifesto: "Manifesto", values: "Values", wods: "WODs", shop: "Shop", bag: "Bag", lang: "Language" },
   hero: { until: "until the next 8 AM", sub: "Est. at sunrise · Crossfit · Family", down: "↓ Show up" },
   manifesto: {
     label: "( 01 ) Manifesto",
@@ -21,8 +21,15 @@ const en = {
     ] as [string, string][],
   },
   statement: ["NOT ELITE.", "NOT THE BEST.", "JUST HERE."],
+  wods: {
+    label: "( 03 ) The WODs",
+    title: ["TODAY’S", "SUFFERING."],
+    sub: "Two classics and four of our own, named after the crew.",
+    kinds: { classic: "Classic", club: "8AM Original" },
+    note: "Scale anything. Weights are men/women Rx. Finish together.",
+  },
   shop: {
-    label: "( 03 ) The Shop",
+    label: "( 04 ) The Shop",
     title: ["WEAR THE", "CREW."],
     add: "Add to bag",
     back: "back",
@@ -46,7 +53,7 @@ const en = {
   },
   toast: { added: "Added to bag", joined: "You’re in. See you at 8." },
   join: {
-    label: "( 04 ) Join us",
+    label: "( 05 ) Join us",
     title: ["SEE YOU", "AT "],
     sub: "Every day. Come as you are. Leave a bit stronger.",
     placeholder: "your@email.com",
@@ -57,7 +64,7 @@ const en = {
 };
 
 const es: typeof en = {
-  nav: { manifesto: "Manifiesto", values: "Valores", shop: "Tienda", bag: "Cesta", lang: "Idioma" },
+  nav: { manifesto: "Manifiesto", values: "Valores", wods: "WODs", shop: "Tienda", bag: "Cesta", lang: "Idioma" },
   hero: { until: "para las próximas 8 AM", sub: "Desde el amanecer · Crossfit · Familia", down: "↓ Aparece" },
   manifesto: {
     label: "( 01 ) Manifiesto",
@@ -75,8 +82,15 @@ const es: typeof en = {
     ],
   },
   statement: ["NI ÉLITE.", "NI LOS MEJORES.", "SOLO ESTAMOS."],
+  wods: {
+    label: "( 03 ) Los WODs",
+    title: ["EL SUFRIMIENTO", "DE HOY."],
+    sub: "Dos clásicos y cuatro nuestros, con nombre de la crew.",
+    kinds: { classic: "Clásico", club: "Original 8AM" },
+    note: "Escala lo que necesites. Pesos Rx hombre/mujer. Se acaba juntos.",
+  },
   shop: {
-    label: "( 03 ) La Tienda",
+    label: "( 04 ) La Tienda",
     title: ["VISTE A", "LA CREW."],
     add: "Añadir a la cesta",
     back: "espalda",
@@ -100,7 +114,7 @@ const es: typeof en = {
   },
   toast: { added: "Añadido a la cesta", joined: "Estás dentro. Nos vemos a las 8." },
   join: {
-    label: "( 04 ) Únete",
+    label: "( 05 ) Únete",
     title: ["NOS VEMOS", "A LAS "],
     sub: "Todos los días. Ven como eres. Vete un poco más fuerte.",
     placeholder: "tu@email.com",

@@ -12,6 +12,7 @@ export default function Nav() {
       <nav>
         <a href="#manifesto">{t.nav.manifesto}</a>
         <a href="#values">{t.nav.values}</a>
+        <a href="#wods">{t.nav.wods}</a>
         <a href="#shop">{t.nav.shop}</a>
         <div className="nav__lang" role="group" aria-label={t.nav.lang}>
           {LANGS.map((l) => (
