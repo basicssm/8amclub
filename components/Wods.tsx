@@ -19,7 +19,7 @@ export default function Wods() {
             <article key={w.id} className="wod">
               <div className="wod__top mono">
                 <span>{String(i + 1).padStart(2, "0")}</span>
-                <span className={`wod__kind wod__kind--${w.kind}`}>{t.wods.kinds[w.kind]}</span>
+                {c.tag && <span className="wod__tag">{c.tag}</span>}
               </div>
               <h3 className="wod__name">{w.name}</h3>
               <p className="wod__format mono">{c.format}</p>

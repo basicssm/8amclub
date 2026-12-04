@@ -24,8 +24,7 @@ const en = {
   wods: {
     label: "( 03 ) The WODs",
     title: ["TODAY’S", "SUFFERING."],
-    sub: "Two classics and four of our own, named after the crew.",
-    kinds: { classic: "Classic", club: "8AM Original" },
+    sub: "8AM originals. Every one named after someone in the crew.",
     note: "Scale anything. Weights are men/women Rx. Finish together.",
   },
   shop: {
@@ -85,8 +84,7 @@ const es: typeof en = {
   wods: {
     label: "( 03 ) Los WODs",
     title: ["EL SUFRIMIENTO", "DE HOY."],
-    sub: "Dos clásicos y cuatro nuestros, con nombre de la crew.",
-    kinds: { classic: "Clásico", club: "Original 8AM" },
+    sub: "Originales 8AM. Cada uno con el nombre de alguien de la crew.",
     note: "Escala lo que necesites. Pesos Rx hombre/mujer. Se acaba juntos.",
   },
   shop: {

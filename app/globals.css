@@ -70,11 +70,10 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;opa
 .wods__head .label{margin:0}
 .wods__head h2{font-family:var(--display);font-weight:400;font-size:clamp(60px,12vw,190px);line-height:.9;text-transform:uppercase}
 .wods__sub{color:var(--mut)}
-.wods__grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
-.wod{background:var(--bg);padding:22px 22px 26px;display:flex;flex-direction:column;gap:14px;transition:background .25s,color .25s}
+.wods__grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1px;padding:1px}
+.wod{background:var(--bg);outline:1px solid var(--line);padding:22px 22px 26px;display:flex;flex-direction:column;gap:14px;transition:background .25s,color .25s}
 .wod__top{display:flex;justify-content:space-between;align-items:center;color:var(--mut)}
-.wod__kind{border:1px solid currentColor;padding:3px 8px;font-size:10px;letter-spacing:.1em}
-.wod__kind--club{background:var(--fg);color:#000;border-color:var(--fg);transform:rotate(-3deg);font-weight:700}
+.wod__tag{padding:3px 8px;font-size:10px;letter-spacing:.1em;background:var(--fg);color:#000;border-color:var(--fg);transform:rotate(-3deg);font-weight:700}
 .wod__name{font-family:var(--display);font-weight:400;font-size:clamp(56px,7vw,96px);line-height:.9;text-transform:uppercase;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
 .wod__format{font-weight:700}
 .wod__moves{display:grid;gap:6px;font-size:14px;line-height:1.4;border-top:1px solid var(--line);padding-top:14px}
@@ -84,7 +83,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;opa
 .wod:hover .wod__name{transform:translateX(8px)}
 .wod:hover .wod__top,.wod:hover .wod__note,.wod:hover .wod__moves li::before{color:#000}
 .wod:hover .wod__moves{border-color:#000}
-.wod:hover .wod__kind--club{background:#000;color:var(--fg);border-color:#000}
+.wod:hover .wod__tag{background:#000;color:var(--fg);border-color:#000}
 .wods__foot{color:var(--mut);margin-top:28px;text-align:center}
 
 /* SHOP */
