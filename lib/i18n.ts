@@ -25,7 +25,7 @@ const en = {
     label: "( 03 ) The WODs",
     original: "8AM Originals",
     title: ["TODAY’S", "SUFFERING."],
-    sub: "Every one named after someone in the crew.",
+    sub: "More coming soon.",
     note: "Loads are Rx men/women · Cap = time cap · Scale anything · Finish together.",
   },
   shop: {
@@ -86,7 +86,7 @@ const es: typeof en = {
     label: "( 03 ) Los WODs",
     original: "Originales 8AM",
     title: ["EL SUFRIMIENTO", "DE HOY."],
-    sub: "Cada uno con el nombre de alguien de la crew.",
+    sub: "Próximamente, más.",
     note: "Cargas Rx hombre/mujer · Cap = tiempo límite · Escala lo que necesites · Se acaba juntos.",
   },
   shop: {
