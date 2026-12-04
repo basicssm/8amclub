@@ -26,7 +26,7 @@ const en = {
     original: "8AM Original",
     title: ["TODAY’S", "SUFFERING."],
     sub: "8AM originals. Every one named after someone in the crew.",
-    note: "Scale anything. Weights are men/women Rx. Finish together.",
+    note: "Loads are Rx men/women · Cap = time cap · Scale anything · Finish together.",
   },
   shop: {
     label: "( 04 ) The Shop",
@@ -87,7 +87,7 @@ const es: typeof en = {
     original: "Original 8AM",
     title: ["EL SUFRIMIENTO", "DE HOY."],
     sub: "Originales 8AM. Cada uno con el nombre de alguien de la crew.",
-    note: "Escala lo que necesites. Pesos Rx hombre/mujer. Se acaba juntos.",
+    note: "Cargas Rx hombre/mujer · Cap = tiempo límite · Escala lo que necesites · Se acaba juntos.",
   },
   shop: {
     label: "( 04 ) La Tienda",
