@@ -93,4 +93,11 @@ export const WODS: Wod[] = [
     es: { format: "AMRAP 16 min", tag: "Sin correr",
       moves: ["10 cal remo", "10 thrusters con mancuerna 15/10 kg", "10 step-ups al cajón"],
       note: "Cero metros corriendo. Órdenes de Rodri." } },
+  { id: "diavlo", name: "El Diavlo",
+    en: { format: "6 rounds · For time", tag: "666",
+      moves: ["6 power cleans 60/40 kg", "6 bar-facing burpees", "6 box jumps", "66 double unders"],
+      note: "6 rounds, 6 reps, 66 jumps. Do the math. The devil is spelled with a V." },
+    es: { format: "6 rondas · Por tiempo", tag: "666",
+      moves: ["6 power cleans 60/40 kg", "6 burpees frente a la barra", "6 saltos al cajón", "66 dobles de comba"],
+      note: "6 rondas, 6 reps, 66 saltos. Haz la cuenta. El diablo se escribe con V." } },
 ];

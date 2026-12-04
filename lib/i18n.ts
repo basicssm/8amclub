@@ -23,6 +23,7 @@ const en = {
   statement: ["NOT ELITE.", "NOT THE BEST.", "JUST HERE."],
   wods: {
     label: "( 03 ) The WODs",
+    original: "8AM Original",
     title: ["TODAY’S", "SUFFERING."],
     sub: "8AM originals. Every one named after someone in the crew.",
     note: "Scale anything. Weights are men/women Rx. Finish together.",
@@ -83,6 +84,7 @@ const es: typeof en = {
   statement: ["NI ÉLITE.", "NI LOS MEJORES.", "SOLO ESTAMOS."],
   wods: {
     label: "( 03 ) Los WODs",
+    original: "Original 8AM",
     title: ["EL SUFRIMIENTO", "DE HOY."],
     sub: "Originales 8AM. Cada uno con el nombre de alguien de la crew.",
     note: "Escala lo que necesites. Pesos Rx hombre/mujer. Se acaba juntos.",

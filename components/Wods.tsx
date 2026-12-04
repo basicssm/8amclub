@@ -19,10 +19,10 @@ export default function Wods() {
             <article key={w.id} className="wod">
               <div className="wod__top mono">
                 <span>{String(i + 1).padStart(2, "0")}</span>
-                {c.tag && <span className="wod__tag">{c.tag}</span>}
+                <span className="wod__orig">{t.wods.original}</span>
               </div>
               <h3 className="wod__name">{w.name}</h3>
-              <p className="wod__format mono">{c.format}</p>
+              <p className="wod__format mono">{c.format}{c.tag && <span className="wod__tag">{c.tag}</span>}</p>
               <ul className="wod__moves">
                 {c.moves.map((m) => <li key={m}>{m}</li>)}
               </ul>
