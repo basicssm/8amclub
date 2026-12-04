@@ -3,6 +3,7 @@ import Image from "next/image";
 import Clock from "@/components/Clock";
 import Reveal from "@/components/Reveal";
 import Shop from "@/components/Shop";
+import Wods from "@/components/Wods";
 import JoinForm from "@/components/JoinForm";
 import { useLang } from "@/components/LangProvider";
 
@@ -44,6 +45,8 @@ export default function Home() {
         <section className="statement">
           <Reveal as="h2">{t.statement[0]}<br />{t.statement[1]}<br /><span>{t.statement[2]}</span></Reveal>
         </section>
+
+        <Wods />
 
         <Shop />
 
