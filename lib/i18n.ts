@@ -23,9 +23,9 @@ const en = {
   statement: ["NOT ELITE.", "NOT THE BEST.", "JUST HERE."],
   wods: {
     label: "( 03 ) The WODs",
-    original: "8AM Original",
+    original: "8AM Originals",
     title: ["TODAY’S", "SUFFERING."],
-    sub: "8AM originals. Every one named after someone in the crew.",
+    sub: "Every one named after someone in the crew.",
     note: "Loads are Rx men/women · Cap = time cap · Scale anything · Finish together.",
   },
   shop: {
@@ -84,9 +84,9 @@ const es: typeof en = {
   statement: ["NI ÉLITE.", "NI LOS MEJORES.", "SOLO ESTAMOS."],
   wods: {
     label: "( 03 ) Los WODs",
-    original: "Original 8AM",
+    original: "Originales 8AM",
     title: ["EL SUFRIMIENTO", "DE HOY."],
-    sub: "Originales 8AM. Cada uno con el nombre de alguien de la crew.",
+    sub: "Cada uno con el nombre de alguien de la crew.",
     note: "Cargas Rx hombre/mujer · Cap = tiempo límite · Escala lo que necesites · Se acaba juntos.",
   },
   shop: {
