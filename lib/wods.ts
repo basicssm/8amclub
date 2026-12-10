@@ -20,11 +20,11 @@ export type Wod = {
 
 export const WODS: Wod[] = [
   { id: "moni", name: "Moni",
-    en: { format: "AMRAP 15 min · One bar 35/25 kg", tag: "Shoulder special",
-      moves: ["6 power snatches", "9 strict shoulder press", "12 overhead lunges (alternating)", "20 shoulder taps"],
+    en: { format: "AMRAP 12 min · One bar 40/30 kg", tag: "Shoulder special",
+      moves: ["3 strict shoulder press", "6 power snatches", "9 overhead squats"],
       note: "One bar, no rest for the delts. Lock out every rep overhead." },
-    es: { format: "AMRAP 15 min · Una barra 35/25 kg", tag: "Especial hombros",
-      moves: ["6 power snatches", "9 press de hombro estricto", "12 zancadas overhead (alternas)", "20 toques de hombro en plancha"],
+    es: { format: "AMRAP 12 min · Una barra 40/30 kg", tag: "Especial hombros",
+      moves: ["3 press de hombro estricto", "6 power snatches", "9 sentadillas overhead"],
       note: "Una barra y cero descanso para los deltoides. Bloquea arriba en cada rep." } },
   { id: "fafi", name: "Fafi",
     en: { format: "4 rounds · For time · Cap 15'",
